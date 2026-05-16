@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | HNOS ZD </title>
+    <meta name="description" content="Solicita tu cotización en Zapata Hermanos. Contáctanos por formulario, teléfono, correo o WhatsApp.">
+
+    <link rel="stylesheet" href="/css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- FRANJA SUPERIOR -->
+    <section class="topbar">
+        <div class="topbar-container">
+            <div class="topbar-left">
+                <span><i class="fa-solid fa-circle-check"></i> Más de 10 años de experiencia</span>
+            </div>
+
+            <div class="topbar-center">
+                <a href="tel:+56982733468"><i class="fa-solid fa-phone"></i> +56 9 8273 3468</a>
+                <a href="mailto:info@zapatahermanos.cl"><i class="fa-solid fa-envelope"></i> Hnoszd@gmail.com</a>
+            </div>
+
+            <div class="topbar-right">
+                <span>Síguenos</span>
+                <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="/imagenes/logo.png" alt="Logo Zapata Hermanos" class="logo-img">
+                <span class="logo-text">Zapata Hermanos</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#confianza">Nosotros</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#testimonios">Testimonios</a>
+                <a href="contacto.html" class="btn-contacto">Cotizar</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO CONTACTO -->
+    <section class="contact-hero">
+        <div class="contact-hero-overlay"></div>
+        <div class="contact-hero-content reveal">
+            <span class="hero-badge">Contáctanos</span>
+            <h1>Solicita tu cotización</h1>
+            <p>
+                Cuéntanos qué necesitas y te ayudaremos con una solución rápida,
+                confiable y ajustada a tu proyecto.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact-section reveal">
+        <div class="contact-wrapper">
+
+            <div class="contact-info">
+                <span class="section-kicker">Información de contacto</span>
+                <h2>Estamos listos para ayudarte</h2>
+                <p>
+                    Puedes escribirnos mediante el formulario, llamarnos directamente
+                    o contactarnos por WhatsApp para una atención más rápida.
+                </p>
+
+                <div class="contact-info-list">
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <strong>Teléfono</strong>
+                            <p>+56 9 8273 3468</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <strong>Correo electrónico</strong>
+                            <p>Hnoszd@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <strong>Cobertura</strong>
+                            <p>Región Metropolitana</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div>
+                            <strong>Horario de atención</strong>
+                            <p>Lunes a sábado</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-quick-actions">
+                    <a href="https://wa.me/56982733468?text=Hola,%20quiero%20cotizar%20un%20servicio" target="_blank" class="btn btn-primary">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                    </a>
+
+                    <a href="tel:+56982733468" class="btn btn-secondary">
+                        <i class="fa-solid fa-phone"></i> Llamar ahora
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <span class="section-kicker">Formulario</span>
+                <h2>Envíanos tu solicitud</h2>
+
+                <form class="contact-form" action="https://formsubmit.co/Hnoszd@gmail.com" method="POST">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_subject" value="Nueva solicitud desde HNOS ZD">
+                        <input type="hidden" name="_next" value="https://hnoszd.cl/gracias.html">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="+56 9 ..." required>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="servicio">Servicio</label>
+                            <select id="servicio" name="servicio" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="construccion">Construcción y remodelación</option>
+                                <option value="aire">Aire acondicionado</option>
+                                <option value="riego">Sistemas de riego</option>
+                                <option value="areas-verdes">Áreas verdes</option>
+                                <option value="otro">Otro servicio</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="direccion">Dirección o comuna</label>
+                        <input type="text" id="direccion" name="direccion" placeholder="Ej: La Florida, Santiago">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Describe tu proyecto</label>
+                        <textarea id="mensaje" name="mensaje" rows="6" placeholder="Cuéntanos qué necesitas, el tipo de trabajo y cualquier detalle importante..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        Enviar solicitud
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="mini-cta reveal">
+        <div class="mini-cta-box">
+            <h2>Atención rápida y soluciones confiables</h2>
+            <p>Estamos preparados para ayudarte con tu proyecto, desde la cotización hasta la ejecución del servicio.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h3>Zapata Hermanos</h3>
+                <p>Soluciones multiservicios con calidad, compromiso y atención profesional.</p>
+            </div>
+
+            <div>
+                <h4>Contacto</h4>
+                <p>+56 9 8273 3468</p>
+                <p>Hnoszd@gmail.com</p>
+            </div>
+
+            <div>
+                <h4>Cobertura</h4>
+                <p>Región Metropolitana</p>
+                <p>Lunes a sábado</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Zapata Hermanos. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/56982733468?text=Hola,%20quiero%20cotizar%20un%20servicio" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>Contáctanos</span>
+    </a>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        const reveals = document.querySelectorAll('.reveal');
+
+        const revealOnScroll = () => {
+            reveals.forEach(el => {
+                const top = el.getBoundingClientRect().top;
+                if (top < window.innerHeight - 80) {
+                    el.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+    </script>
+</body>
+</html>
